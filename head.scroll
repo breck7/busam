@@ -1,6 +1,6 @@
 importOnly
 baseUrl https://busam.breck.lol/
-openGraphImage sam-hedcut.png
+openGraphImage og.png
 blog.parsers
 editBaseUrl https://github.com/breck7/busam/blob/main/
 bu.scroll
